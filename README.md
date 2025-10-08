@@ -67,6 +67,10 @@ Feel free to reach out for collaborations or freelance opportunities:
 
 ---
 
+![Profile Views](https://komarev.com/ghpvc/?username=aryansinhacodes&color=blue)
+
+---
+
 ## ⚡ Fun Fact
 I love building **clean, responsive, and fast websites** that are both functional and visually appealing. I also leverage **AI tools like ChatGPT and Claude** for debugging, learning, and optimizing my code.  
 
